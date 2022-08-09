@@ -8,6 +8,8 @@ Select a topic to continue:
 - - [Adding the CSS and JS](https://github.com/ArTDsL/puregallery-js/wiki/Setting-up#adding-the-css-and-js)
 - - [Loading the Pure Gallery](https://github.com/ArTDsL/puregallery-js/wiki/Setting-up#loading-the-pure-gallery)
 - [First Steps](https://github.com/ArTDsL/puregallery-js/wiki/First-Steps)
-- Adding Images
+- [Adding Images](https://github.com/ArTDsL/puregallery-js/wiki/Adding-Images)
+- Examples
+- - Using 2 (or more) Galleries in a same page
 
 Report any issues [here](https://github.com/ArTDsL/puregallery-js/issues) on **issues page**.
