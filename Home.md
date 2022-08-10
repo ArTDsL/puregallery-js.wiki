@@ -10,6 +10,6 @@ Select a topic to continue:
 - [First Steps](https://github.com/ArTDsL/puregallery-js/wiki/First-Steps)
 - [Adding Images](https://github.com/ArTDsL/puregallery-js/wiki/Adding-Images)
 - [Examples](https://github.com/ArTDsL/puregallery-js/wiki/Examples)
-- - [Using 2 (or more) Galleries in a same page](https://github.com/ArTDsL/puregallery-js/wiki/Examples#using-2-or-more-galleries-in-the-same-page)
+- - [Using 2 (or more) Galleries in the Same Page](https://github.com/ArTDsL/puregallery-js/wiki/Examples#using-2-or-more-galleries-in-the-same-page)
 
 Report any issues [here](https://github.com/ArTDsL/puregallery-js/issues) on **issues page**.
